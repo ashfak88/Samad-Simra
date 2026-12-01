@@ -434,6 +434,19 @@ h1,h2,h3{ margin:0; font-weight:500; }
 .nikkah-year{ font-size:17px; letter-spacing:0.4em; color:var(--ink-faint); margin-bottom:36px; font-weight:600; }
 .nikkah-venue{ font-size:22px; color:var(--ink); margin-bottom:4px; font-weight:700; }
 .nikkah-loc{ font-size:15px; letter-spacing:0.14em; color:var(--ink-soft); margin-bottom:38px; font-weight:600; }
+#nikkah .teaser-whisper{ margin-bottom:34px; }
+
+/* Tap to Reveal — orb collapses, details unfold in place */
+.nikkah-gate{ max-height:220px; transition:max-height .8s var(--ease), opacity .6s var(--ease); }
+.nikkah-gate.opened{ max-height:0; opacity:0; overflow:hidden; pointer-events:none; }
+.nikkah-gate .reveal-orb .orb-core{ animation:orbPulse 2.4s ease-in-out infinite; }
+@keyframes orbPulse{ 0%,100%{ box-shadow:0 6px 22px rgba(91,59,36,0.18);} 50%{ box-shadow:0 6px 30px rgba(165,113,60,0.38);} }
+.nikkah-details{
+  max-height:0; opacity:0; overflow:hidden;
+  transform:translateY(14px);
+  transition:max-height 1.1s var(--ease), opacity 1s var(--ease) .2s, transform 1s var(--ease) .2s;
+}
+.nikkah-details.show{ max-height:520px; opacity:1; transform:none; }
 
 /* ============================================================
    JOURNEY

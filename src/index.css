@@ -377,6 +377,8 @@ h1,h2,h3{ margin:0; font-weight:500; }
   margin-bottom:46px;
   font-weight:600;
 }
+.couple-art{ width:min(280px,72vw); margin:-18px auto 30px; }
+.couple-art svg{ display:block; width:100%; height:auto; }
 .ts-name{
   font-size:clamp(30px,8vw,42px);
   letter-spacing:0.08em;
@@ -494,7 +496,7 @@ h1,h2,h3{ margin:0; font-weight:500; }
 #teaser{
   background-image:url('/assets/images/reception-reveal-bg.png');
   background-size:cover; background-position:center center;
-  min-height:100svh;
+  min-height:70svh;
   display:flex; align-items:center;
 }
 .teaser-eyebrow{ font-size:15px; letter-spacing:0.4em; color:var(--copper-deep); margin-bottom:18px; font-weight:600; }

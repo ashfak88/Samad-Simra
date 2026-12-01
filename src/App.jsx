@@ -19,6 +19,8 @@ const run = (s) =>
     if (!s.src) resolve()
   })
 
+const nikahOnly = window.location.pathname.replace(/\/+$/, '').toLowerCase() === '/nikah'
+
 export default function App() {
   const started = useRef(false)
   useEffect(() => {
@@ -34,7 +36,7 @@ export default function App() {
   }, [])
   return (
     <>
-      <Page />
+      <Page nikahOnly={nikahOnly} />
       <div style={{ background: '#f5c486', padding: '14px 0 26px', textAlign: 'center', fontSize: 10, letterSpacing: '.28em', textTransform: 'uppercase', color: 'rgba(60,50,40,.6)', fontFamily: "sans-serif" }}>
         <Credit />
       </div>
